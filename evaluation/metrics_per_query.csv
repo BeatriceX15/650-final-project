@@ -1,0 +1,121 @@
+﻿query_id,query,method,nDCG@10,AP@10,P@10,pooled_relevant_ge3,judged_at_25
+q01,daily job listings,BM25,0.0,0.0,0.0,3,25
+q01,daily job listings,Random,0.07975578511222961,0.047619047619047616,0.1,3,25
+q01,daily job listings,TF-IDF,0.030868564688372437,0.0,0.0,3,25
+q02,a tool to summarize PDF documents,BM25,0.20726809288077383,0.0,0.0,2,25
+q02,a tool to summarize PDF documents,Random,0.0389459497356743,0.0,0.0,2,25
+q02,a tool to summarize PDF documents,TF-IDF,0.1908872768997013,0.0,0.0,2,25
+q03,AI coding assistant,BM25,0.33366676263590517,0.09714285714285714,0.2,5,25
+q03,AI coding assistant,Random,0.01871977098704016,0.0,0.0,5,25
+q03,AI coding assistant,TF-IDF,0.10052172881815984,0.0,0.0,5,25
+q04,Claude skills for reviewing code,BM25,0.007940739462198313,0.0,0.0,9,25
+q04,Claude skills for reviewing code,Random,0.0,0.0,0.0,9,25
+q04,Claude skills for reviewing code,TF-IDF,0.32245496303248883,0.14814814814814814,0.3,9,25
+q05,build a landing page with Claude,BM25,0.7404030941069341,0.5,0.2,3,25
+q05,build a landing page with Claude,Random,0.0,0.0,0.0,3,25
+q05,build a landing page with Claude,TF-IDF,0.8213521087879078,0.6666666666666666,0.2,3,25
+q06,use Claude to help write research papers,BM25,0.554656869234364,0.48571428571428565,0.3,5,25
+q06,use Claude to help write research papers,Random,0.0,0.0,0.0,5,25
+q06,use Claude to help write research papers,TF-IDF,0.3626074913414629,0.22166666666666668,0.3,5,25
+q07,turn a photo into a 3D model,BM25,0.3957002974893484,0.1875,0.2,4,25
+q07,turn a photo into a 3D model,Random,0.0,0.0,0.0,4,25
+q07,turn a photo into a 3D model,TF-IDF,0.028005404681279523,0.0,0.0,4,25
+q08,create animated videos with Claude,BM25,0.5554690439499949,0.30423280423280424,0.4,9,25
+q08,create animated videos with Claude,Random,0.08966597282239619,0.012345679012345678,0.1,9,25
+q08,create animated videos with Claude,TF-IDF,0.41788279509289394,0.1861111111111111,0.4,9,25
+q09,generate videos with ComfyUI,BM25,0.6471920968466583,0.40646258503401356,0.6,14,25
+q09,generate videos with ComfyUI,Random,0.0,0.0,0.0,14,25
+q09,generate videos with ComfyUI,TF-IDF,0.49779358782666405,0.18174603174603174,0.4,14,25
+q10,convert text to speech,BM25,0.2651228694650434,0.14666666666666667,0.2,5,25
+q10,convert text to speech,Random,0.0,0.0,0.0,5,25
+q10,convert text to speech,TF-IDF,0.39451859411590706,0.13333333333333333,0.2,5,25
+q11,make PDF files smaller,BM25,0.0,0.0,0.0,2,25
+q11,make PDF files smaller,Random,0.6008665383907587,0.5,0.1,2,25
+q11,make PDF files smaller,TF-IDF,0.1942314411884183,0.05555555555555555,0.1,2,25
+q12,test a website with Claude Code,BM25,0.21575299863915245,0.05555555555555555,0.1,6,25
+q12,test a website with Claude Code,Random,0.006611528501541601,0.0,0.0,6,25
+q12,test a website with Claude Code,TF-IDF,0.7024561437760428,0.5361111111111111,0.4,6,25
+q13,check how much my Steam game library is worth,BM25,1.0,0.0,0.0,0,25
+q13,check how much my Steam game library is worth,Random,0.0,0.0,0.0,0,25
+q13,check how much my Steam game library is worth,TF-IDF,1.0,0.0,0.0,0,25
+q14,save Telegram chat history to a file,BM25,0.8415871611338608,1.0,0.1,1,25
+q14,save Telegram chat history to a file,Random,0.0,0.0,0.0,1,25
+q14,save Telegram chat history to a file,TF-IDF,0.8415871611338608,1.0,0.1,1,25
+q15,schedule posts across multiple social media accounts,BM25,0.9788336046678388,1.0,0.2,2,25
+q15,schedule posts across multiple social media accounts,Random,0.0,0.0,0.0,2,25
+q15,schedule posts across multiple social media accounts,TF-IDF,0.8518786984801279,0.6428571428571428,0.2,2,25
+q16,test a trading strategy with historical data,BM25,0.7796771659954091,0.40740740740740744,0.2,3,25
+q16,test a trading strategy with historical data,Random,0.0,0.0,0.0,3,25
+q16,test a trading strategy with historical data,TF-IDF,0.5900648429445989,0.3333333333333333,0.1,3,25
+q17,check a website for security vulnerabilities,BM25,0.10593285620707854,0.0,0.0,2,25
+q17,check a website for security vulnerabilities,Random,0.1482995732748441,0.05,0.1,2,25
+q17,check a website for security vulnerabilities,TF-IDF,0.14543930682951697,0.0,0.0,2,25
+q18,connect a smart speaker to Home Assistant,BM25,0.6142988121144051,0.5555555555555555,0.2,3,25
+q18,connect a smart speaker to Home Assistant,Random,0.0,0.0,0.0,3,25
+q18,connect a smart speaker to Home Assistant,TF-IDF,0.5983930330808233,0.42857142857142855,0.2,3,25
+q19,MiniMax coding workflow skills,BM25,0.6134846786217857,1.0,0.1,1,25
+q19,MiniMax coding workflow skills,Random,0.0,0.0,0.0,1,25
+q19,MiniMax coding workflow skills,TF-IDF,0.7431261094354563,1.0,0.1,1,25
+q20,send API requests from the terminal,BM25,0.6324683740296485,0.5,0.1,2,25
+q20,send API requests from the terminal,Random,0.05175530762847986,0.0,0.0,2,25
+q20,send API requests from the terminal,TF-IDF,0.6853970471555054,0.5,0.1,2,25
+q21,Neural networks with Python and PyTorch,BM25,0.5338132403832215,0.23958333333333334,0.7,24,25
+q21,Neural networks with Python and PyTorch,Random,0.2598906839895695,0.0375,0.2,24,25
+q21,Neural networks with Python and PyTorch,TF-IDF,0.5581195774169221,0.20198412698412702,0.7,24,25
+q22,Node.js projects for building conversational chatbots,BM25,0.2817959106613602,0.0925925925925926,0.2,6,25
+q22,Node.js projects for building conversational chatbots,Random,0.09958575039596286,0.027777777777777776,0.1,6,25
+q22,Node.js projects for building conversational chatbots,TF-IDF,0.08233836093019375,0.0,0.0,6,25
+q23,PyTorch object detection in images,BM25,0.39245755005498845,0.0,0.0,1,25
+q23,PyTorch object detection in images,Random,0.13426565200943258,0.0,0.0,1,25
+q23,PyTorch object detection in images,TF-IDF,0.43210973300769506,0.0,0.0,1,25
+q24,PyTorch time series forecasting,BM25,0.5193489394603603,0.0,0.0,0,25
+q24,PyTorch time series forecasting,Random,0.0,0.0,0.0,0,25
+q24,PyTorch time series forecasting,TF-IDF,0.0,0.0,0.0,0,25
+q25,PDF question-answering chatbots,BM25,0.4056936360388803,0.2,0.1,1,25
+q25,PDF question-answering chatbots,Random,0.013243943007582002,0.0,0.0,1,25
+q25,PDF question-answering chatbots,TF-IDF,0.582534958481667,0.25,0.1,1,25
+q26,LangGraph projects for coordinating multiple AI agents,BM25,0.3979612976741664,0.13333333333333333,0.3,9,25
+q26,LangGraph projects for coordinating multiple AI agents,Random,0.08009869240938661,0.037037037037037035,0.1,9,25
+q26,LangGraph projects for coordinating multiple AI agents,TF-IDF,0.2629902621922006,0.09193121693121692,0.3,9,25
+q27,Python projects using PostgreSQL,BM25,0.8523712695100767,0.6830357142857143,0.6,8,25
+q27,Python projects using PostgreSQL,Random,0.07919976518381322,0.0,0.0,8,25
+q27,Python projects using PostgreSQL,TF-IDF,0.7043265536575541,0.5,0.4,8,25
+q28,projects combining LangChain and FastAPI,BM25,0.3072396704834712,0.12222222222222223,0.2,3,25
+q28,projects combining LangChain and FastAPI,Random,0.12305994385249731,0.037037037037037035,0.1,3,25
+q28,projects combining LangChain and FastAPI,TF-IDF,0.23963773788866125,0.037037037037037035,0.1,3,25
+q29,JavaScript projects for image classification,BM25,0.25375605704113835,0.0,0.0,0,25
+q29,JavaScript projects for image classification,Random,0.0,0.0,0.0,0,25
+q29,JavaScript projects for image classification,TF-IDF,0.23020062434474026,0.0,0.0,0,25
+q30,Python projects for answering database questions,BM25,0.10862643842098482,0.0,0.0,1,25
+q30,Python projects for answering database questions,Random,0.014397049580340817,0.0,0.0,1,25
+q30,Python projects for answering database questions,TF-IDF,0.22072346895190878,0.0,0.0,1,25
+q31,Natural language to SQL,BM25,0.2728179342680571,0.0,0.0,0,25
+q31,Natural language to SQL,Random,0.0,0.0,0.0,0,25
+q31,Natural language to SQL,TF-IDF,0.15230096616081765,0.0,0.0,0,25
+q32,anomaly detection for time series data,BM25,0.45095566874487136,0.25,0.1,2,25
+q32,anomaly detection for time series data,Random,0.0,0.0,0.0,2,25
+q32,anomaly detection for time series data,TF-IDF,0.5740290579625345,0.375,0.2,2,25
+q33,Semantic search with embeddings,BM25,0.5874555225159347,0.3888888888888889,0.3,6,25
+q33,Semantic search with embeddings,Random,0.02424676912338159,0.0,0.0,6,25
+q33,Semantic search with embeddings,TF-IDF,0.5283031195649402,0.3055555555555555,0.3,6,25
+q34,Text-to-3D generation,BM25,0.4516372017075846,0.3,0.2,4,25
+q34,Text-to-3D generation,Random,0.08124677775915683,0.0,0.0,4,25
+q34,Text-to-3D generation,TF-IDF,0.22368042731697735,0.25,0.1,4,25
+q35,LangChain document summarization,BM25,0.46078353617113404,0.5,0.1,1,25
+q35,LangChain document summarization,Random,0.18057539016715796,0.0,0.0,1,25
+q35,LangChain document summarization,TF-IDF,0.4466813459496183,0.5,0.1,1,25
+q36,Multi-agent debate,BM25,0.5008416022703909,0.0,0.0,0,25
+q36,Multi-agent debate,Random,0.15107780007857172,0.0,0.0,0,25
+q36,Multi-agent debate,TF-IDF,0.2786458749570162,0.0,0.0,0,25
+q37,Multi-agent task planning,BM25,0.21882582317269153,0.02,0.1,10,25
+q37,Multi-agent task planning,Random,0.0,0.0,0.0,10,25
+q37,Multi-agent task planning,TF-IDF,0.32544873223671966,0.1161904761904762,0.3,10,25
+q38,MCP database tools,BM25,0.609277108456632,0.355,0.3,5,25
+q38,MCP database tools,Random,0.029407936054053983,0.0,0.0,5,25
+q38,MCP database tools,TF-IDF,0.2567282807556302,0.1,0.1,5,25
+q39,Python recommendation system,BM25,0.022788611600447737,0.0,0.0,1,25
+q39,Python recommendation system,Random,0.0,0.0,0.0,1,25
+q39,Python recommendation system,TF-IDF,0.302731393870204,0.125,0.1,1,25
+q40,Python web scraping,BM25,0.6806365702560412,0.475,0.3,5,25
+q40,Python web scraping,Random,0.038553703301643705,0.0,0.0,5,25
+q40,Python web scraping,TF-IDF,0.34858200142982115,0.15,0.2,5,25

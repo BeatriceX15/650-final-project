@@ -1,0 +1,5 @@
+PASS: 40 queries; 2,402 unique query-repo labels; 3,000 ranked rows fully judged.
+PASS: 6 conflicting pairs adjudicated; 1 missing annotation filled; original source files unchanged.
+PASS: Excel parsing independently checked against openpyxl; all 120 query-method nDCG values checked against scikit-learn.
+PASS: hand-calculated AP/P@10, ideal ranking and no-positive edge cases.
+PASS: standard-library-only rerun from refreshed Google Sheets export reproduces identical metrics.
