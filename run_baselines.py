@@ -1,6 +1,5 @@
-# 评分公式和检索过程参考hw2ranker.py
+# Scoring and retrieval follow hw2ranker.py.
 
-import argparse
 import csv
 import html
 import json
@@ -118,6 +117,30 @@ def write_csv(path, rows, columns):
         writer.writerows(rows)
 
 
+QUERIES_2 = [
+    "Neural networks with Python and PyTorch",
+    "Node.js projects for building conversational chatbots",
+    "PyTorch object detection in images",
+    "PyTorch time series forecasting",
+    "PDF question-answering chatbots",
+    "LangGraph projects for coordinating multiple AI agents",
+    "Python projects using PostgreSQL",
+    "projects combining LangChain and FastAPI",
+    "JavaScript projects for image classification",
+    "Python projects for answering database questions",
+    "Natural language to SQL",
+    "anomaly detection for time series data",
+    "Semantic search with embeddings",
+    "Text-to-3D generation",
+    "LangChain document summarization",
+    "Multi-agent debate",
+    "Multi-agent task planning",
+    "MCP database tools",
+    "Python recommendation system",
+    "Python web scraping",
+]
+
+
 def run(data_path, output_dir, top_k, seed, stopwords_path,
         query_texts=QUERIES, query_start=1):
     with data_path.open(encoding="utf-8") as file:
@@ -152,7 +175,6 @@ def run(data_path, output_dir, top_k, seed, stopwords_path,
                                 "description": repo.get("description") or ""})
                 pooled_ids.add(doc_id)
 
-        #######
         shuffled_ids = sorted(pooled_ids)
         random.Random(seed + 10000 + i).shuffle(shuffled_ids)
         for doc_id in shuffled_ids:
@@ -163,13 +185,16 @@ def run(data_path, output_dir, top_k, seed, stopwords_path,
                          "readme_excerpt": clean_text(repo["readme_raw"])[:1800],
                          "relevance": "", "notes": ""})
 
+    part = f"{query_start:02d}-{query_start + len(queries) - 1:02d}"
     output_dir.mkdir(parents=True, exist_ok=True)
-    write_csv(output_dir / "retrieval_results.csv", results,
+    write_csv(output_dir / f"rankings_{part}.csv", results,
               ["query_id", "query", "method", "rank", "repo_id", "full_name",
                "repo_url", "score", "description"])
     columns = ["query_id", "query", "repo_id", "full_name", "repo_url", "description",
                "readme_excerpt", "relevance", "notes"]
-    write_csv(output_dir / "annotation_pool.csv", pool, columns)
+    blank = PROJECT_DIR / "annotations" / f"queries_{part}_blank.csv"
+    blank.parent.mkdir(exist_ok=True)
+    write_csv(blank, pool, columns)
 
     print(f"Repositories: {len(repositories)} | Queries: {len(queries)} | Top k: {top_k}")
     print(f"Result rows: {len(results)} | Unique query-repo pairs to annotate: {len(pool)}")
@@ -177,11 +202,7 @@ def run(data_path, output_dir, top_k, seed, stopwords_path,
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--data", type=Path, default=PROJECT_DIR / "projects.jsonl")
-    parser.add_argument("--output", type=Path, default=PROJECT_DIR / "baseline_results")
-    parser.add_argument("--top-k", type=int, default=25)
-    parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--stopwords", type=Path, default=PROJECT_DIR / "stopwords.txt")
-    args = parser.parse_args()
-    run(args.data, args.output, args.top_k, args.seed, args.stopwords)
+    data = PROJECT_DIR / "data"
+    for start, queries in [(1, QUERIES), (21, QUERIES_2)]:
+        run(data / "projects.jsonl", PROJECT_DIR / "evaluation", 25, 42,
+            data / "stopwords.txt", queries, start)

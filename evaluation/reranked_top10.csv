@@ -1,0 +1,401 @@
+﻿query_id,query,rank,bm25_rank,repo_id,full_name,repo_url,ce_score,relevance
+q01,daily job listings,1,21,1434474411,typetheoryforall/FVjobs,https://github.com/typetheoryforall/FVjobs,-6.190329551696777,4
+q01,daily job listings,2,17,1436255703,tonbistudio/hermes-marketing-dashboard,https://github.com/tonbistudio/hermes-marketing-dashboard,-6.409701347351074,0
+q01,daily job listings,3,19,1436594691,johunsang/vibe-coding-news,https://github.com/johunsang/vibe-coding-news,-6.86649227142334,0
+q01,daily job listings,4,1,1440041276,SamueleBassoli/hermes-fleet-apps,https://github.com/SamueleBassoli/hermes-fleet-apps,-7.786680221557617,0
+q01,daily job listings,5,5,1433822915,cplj/axiocairn-mcp,https://github.com/cplj/axiocairn-mcp,-8.548364639282227,0
+q01,daily job listings,6,16,1442179828,Jakeschincariol/seed-skill,https://github.com/Jakeschincariol/seed-skill,-8.782332420349121,0
+q01,daily job listings,7,7,1433990381,Adityaraj0421/dalal-street-skills,https://github.com/Adityaraj0421/dalal-street-skills,-8.831049919128418,0
+q01,daily job listings,8,15,1440429440,Alpha-Park/genpark-personal-agent-salivary-amylase-amy1-copy-number-starch-skill,https://github.com/Alpha-Park/genpark-personal-agent-salivary-amylase-amy1-copy-number-starch-skill,-9.057141304016113,0
+q01,daily job listings,9,22,1434106612,kaithoughtarchitect/toppingout,https://github.com/kaithoughtarchitect/toppingout,-9.205341339111328,0
+q01,daily job listings,10,4,1443247580,larajeftic/memechain,https://github.com/larajeftic/memechain,-9.35448932647705,0
+q02,a tool to summarize PDF documents,1,4,1441998475,MacroMonetary/windows-scanned-pdf-ocr-converter-windows,https://github.com/MacroMonetary/windows-scanned-pdf-ocr-converter-windows,0.13622720539569855,0
+q02,a tool to summarize PDF documents,2,2,1434174377,yihua127/studentflow,https://github.com/yihua127/studentflow,-2.2688698768615723,1
+q02,a tool to summarize PDF documents,3,6,1438249649,GarauGarau/GemmaDesk,https://github.com/GarauGarau/GemmaDesk,-4.095005035400391,1
+q02,a tool to summarize PDF documents,4,13,1435175567,MUSE-AI-Lab/SurveyGraph,https://github.com/MUSE-AI-Lab/SurveyGraph,-4.2471771240234375,4
+q02,a tool to summarize PDF documents,5,25,1442827313,maxwilsoneng2098t9/pdf-compressor-offline,https://github.com/maxwilsoneng2098t9/pdf-compressor-offline,-4.838757038116455,0
+q02,a tool to summarize PDF documents,6,11,1435533356,Ping-2o/CVE-2026-112611-cg-shading,https://github.com/Ping-2o/CVE-2026-112611-cg-shading,-5.008955478668213,0
+q02,a tool to summarize PDF documents,7,15,1438327633,MarcLeinenDE/paperless-ngx-mail-header,https://github.com/MarcLeinenDE/paperless-ngx-mail-header,-5.078851699829102,0
+q02,a tool to summarize PDF documents,8,23,1438705730,abbas371183-hub/microsoft-word-desktop-2026,https://github.com/abbas371183-hub/microsoft-word-desktop-2026,-5.156692028045654,0
+q02,a tool to summarize PDF documents,9,14,1440732401,lose4578/Auriga,https://github.com/lose4578/Auriga,-5.7545647621154785,0
+q02,a tool to summarize PDF documents,10,22,1438742912,E-zClap/auctopus,https://github.com/E-zClap/auctopus,-6.113153457641602,0
+q03,AI coding assistant,1,7,1434971640,devMarksKnobb/OllamaCode,https://github.com/devMarksKnobb/OllamaCode,4.169516563415527,4
+q03,AI coding assistant,2,6,1439179964,HojooonKim/PaperDesk,https://github.com/HojooonKim/PaperDesk,0.9442763328552246,0
+q03,AI coding assistant,3,25,1437575586,PlantCraft/PlantCraft,https://github.com/PlantCraft/PlantCraft,-1.1759768724441528,1
+q03,AI coding assistant,4,9,1439596527,GhanshyamPaunikar/rayban-meta-god-mode,https://github.com/GhanshyamPaunikar/rayban-meta-god-mode,-1.4278854131698608,2
+q03,AI coding assistant,5,10,1437174676,Eugen417/HA-Yandex-generative_ai_conversation,https://github.com/Eugen417/HA-Yandex-generative_ai_conversation,-2.171062469482422,0
+q03,AI coding assistant,6,13,1439130402,the-scott-davis/netorbit,https://github.com/the-scott-davis/netorbit,-2.24000883102417,0
+q03,AI coding assistant,7,14,1434617967,mayukh4/jansky,https://github.com/mayukh4/jansky,-2.798457145690918,0
+q03,AI coding assistant,8,1,1438844339,BaggaBruh/jbl-partybox-ha,https://github.com/BaggaBruh/jbl-partybox-ha,-3.018357038497925,0
+q03,AI coding assistant,9,21,1439784463,Bronove/printfarm-assistant,https://github.com/Bronove/printfarm-assistant,-3.817227840423584,0
+q03,AI coding assistant,10,17,1442100914,Clahen86/ha-madplan,https://github.com/Clahen86/ha-madplan,-4.607490539550781,0
+q04,Claude skills for reviewing code,1,19,1441140242,Shubhamkumartrichy/claude-trading-skills-india,https://github.com/Shubhamkumartrichy/claude-trading-skills-india,4.925411224365234,0
+q04,Claude skills for reviewing code,2,4,1439330075,prakhar-mathur4/sre-skills,https://github.com/prakhar-mathur4/sre-skills,4.6530280113220215,1
+q04,Claude skills for reviewing code,3,1,1437923362,JimmyRaoUF/academic-revision-checklist,https://github.com/JimmyRaoUF/academic-revision-checklist,1.576882243156433,0
+q04,Claude skills for reviewing code,4,15,1435566867,randomonkey05/SolidCraft-Agent-Skills,https://github.com/randomonkey05/SolidCraft-Agent-Skills,0.7915149927139282,0
+q04,Claude skills for reviewing code,5,13,1438510240,sxhzju/sound,https://github.com/sxhzju/sound,-0.5334963798522949,0
+q04,Claude skills for reviewing code,6,12,1440204450,jha0313/second-brain-eval-kit,https://github.com/jha0313/second-brain-eval-kit,-1.3316112756729126,2
+q04,Claude skills for reviewing code,7,18,1441673443,manfaria/orcamento-familiar,https://github.com/manfaria/orcamento-familiar,-4.0897536277771,0
+q04,Claude skills for reviewing code,8,25,1439579987,alphaparkinc/genpark-personal-agent-cerebral-tissue-oxygenation-nirs-hypoxia-sentinel-skill,https://github.com/alphaparkinc/genpark-personal-agent-cerebral-tissue-oxygenation-nirs-hypoxia-sentinel-skill,-4.495678901672363,0
+q04,Claude skills for reviewing code,9,24,1439133581,alphaparkinc/genpark-personal-agent-continuous-ketone-biosensor-acetoacetate-partition-skill,https://github.com/alphaparkinc/genpark-personal-agent-continuous-ketone-biosensor-acetoacetate-partition-skill,-4.778105735778809,0
+q04,Claude skills for reviewing code,10,21,1439577602,alphaparkinc/genpark-personal-agent-mitochondrial-coq10-ubiquinol-redox-ratio-skill,https://github.com/alphaparkinc/genpark-personal-agent-mitochondrial-coq10-ubiquinol-redox-ratio-skill,-5.218930721282959,0
+q05,build a landing page with Claude,1,1,1434017230,Motionsites-AI/claude-skill,https://github.com/Motionsites-AI/claude-skill,5.781631946563721,4
+q05,build a landing page with Claude,2,17,1440225831,Theoxmotion/whatif-3d-studio,https://github.com/Theoxmotion/whatif-3d-studio,0.7389916181564331,0
+q05,build a landing page with Claude,3,25,1435848831,ritikrishu/iterm-dash,https://github.com/ritikrishu/iterm-dash,-0.7610660791397095,0
+q05,build a landing page with Claude,4,18,1437796808,0-SOFT/ClaudeReset,https://github.com/0-SOFT/ClaudeReset,-2.3751027584075928,0
+q05,build a landing page with Claude,5,22,1437810687,CodeCombustion/injection-sentinel,https://github.com/CodeCombustion/injection-sentinel,-3.758335590362549,0
+q05,build a landing page with Claude,6,19,1439019907,OjasMishra32/applytwin,https://github.com/OjasMishra32/applytwin,-4.137670516967773,0
+q05,build a landing page with Claude,7,2,1435735611,felipebasurto/unslop-ui,https://github.com/felipebasurto/unslop-ui,-4.373473644256592,2
+q05,build a landing page with Claude,8,4,1435793664,jseanj/web-design-skill,https://github.com/jseanj/web-design-skill,-5.637080192565918,4
+q05,build a landing page with Claude,9,24,1436242021,undefined-ui/explain-skill,https://github.com/undefined-ui/explain-skill,-6.535799980163574,1
+q05,build a landing page with Claude,10,9,1433749263,OpenSourceAssist/awesome-agent-skills,https://github.com/OpenSourceAssist/awesome-agent-skills,-6.714081764221191,1
+q06,use Claude to help write research papers,1,5,1439179964,HojooonKim/PaperDesk,https://github.com/HojooonKim/PaperDesk,3.5921881198883057,1
+q06,use Claude to help write research papers,2,3,1434681806,jcthrash/rss_agent_claude,https://github.com/jcthrash/rss_agent_claude,2.397908926010132,2
+q06,use Claude to help write research papers,3,22,1442179828,Jakeschincariol/seed-skill,https://github.com/Jakeschincariol/seed-skill,1.9939486980438232,0
+q06,use Claude to help write research papers,4,19,1438798569,evalyze-ai/yc-application-coach,https://github.com/evalyze-ai/yc-application-coach,1.9912781715393066,0
+q06,use Claude to help write research papers,5,25,1434450503,kirstenhosic/user-research-assistant,https://github.com/kirstenhosic/user-research-assistant,1.9775054454803467,0
+q06,use Claude to help write research papers,6,24,1435392816,JamesOliverSEO/linkbuilding-skill,https://github.com/JamesOliverSEO/linkbuilding-skill,-0.7499458193778992,0
+q06,use Claude to help write research papers,7,10,1433822915,cplj/axiocairn-mcp,https://github.com/cplj/axiocairn-mcp,-0.891727089881897,0
+q06,use Claude to help write research papers,8,14,1439465714,jiassia/manuweave,https://github.com/jiassia/manuweave,-1.5881812572479248,3
+q06,use Claude to help write research papers,9,21,1433749263,OpenSourceAssist/awesome-agent-skills,https://github.com/OpenSourceAssist/awesome-agent-skills,-2.560412645339966,1
+q06,use Claude to help write research papers,10,18,1437923362,JimmyRaoUF/academic-revision-checklist,https://github.com/JimmyRaoUF/academic-revision-checklist,-2.845468759536743,4
+q07,turn a photo into a 3D model,1,2,1437555556,speridlabs/idol-sdk,https://github.com/speridlabs/idol-sdk,4.781816482543945,4
+q07,turn a photo into a 3D model,2,12,1436272717,lovisdotio/video-to-texture,https://github.com/lovisdotio/video-to-texture,0.7268105149269104,1
+q07,turn a photo into a 3D model,3,13,1442071141,SauersML/vlens,https://github.com/SauersML/vlens,-0.004735822789371014,0
+q07,turn a photo into a 3D model,4,4,1441489382,FrankLyu/Optical-Layout-Designer,https://github.com/FrankLyu/Optical-Layout-Designer,-1.5199611186981201,0
+q07,turn a photo into a 3D model,5,8,1438944068,Nynxz/ComfyUI-Idol,https://github.com/Nynxz/ComfyUI-Idol,-1.9954042434692383,4
+q07,turn a photo into a 3D model,6,19,1435168495,leroy989/ComfyUI-MOSS-QwenVL-Layout,https://github.com/leroy989/ComfyUI-MOSS-QwenVL-Layout,-4.013603687286377,0
+q07,turn a photo into a 3D model,7,1,1436127152,sintetizacom/easycomfee,https://github.com/sintetizacom/easycomfee,-4.893043518066406,0
+q07,turn a photo into a 3D model,8,17,1441339520,camenduru/VRMHairMaker,https://github.com/camenduru/VRMHairMaker,-5.266752243041992,3
+q07,turn a photo into a 3D model,9,6,1433850147,fixed-42/comfyui-sameface,https://github.com/fixed-42/comfyui-sameface,-6.27142333984375,0
+q07,turn a photo into a 3D model,10,3,1434380145,JGSPL-dev/sc64-A3D-library-menu,https://github.com/JGSPL-dev/sc64-A3D-library-menu,-6.371258735656738,0
+q08,create animated videos with Claude,1,1,1435204224,GTAI-1/guney-motion-kit,https://github.com/GTAI-1/guney-motion-kit,5.921182155609131,4
+q08,create animated videos with Claude,2,3,1439412856,Theoxmotion/story-video-studio,https://github.com/Theoxmotion/story-video-studio,5.143981456756592,4
+q08,create animated videos with Claude,3,24,1438798309,TheNoumanDev/zero-dollar-studio,https://github.com/TheNoumanDev/zero-dollar-studio,4.92302942276001,4
+q08,create animated videos with Claude,4,11,1436559096,win4r/video-director,https://github.com/win4r/video-director,3.272610664367676,4
+q08,create animated videos with Claude,5,18,1436345807,alwinecor/clawd-stickers,https://github.com/alwinecor/clawd-stickers,1.9843440055847168,0
+q08,create animated videos with Claude,6,2,1434017230,Motionsites-AI/claude-skill,https://github.com/Motionsites-AI/claude-skill,1.4952712059020996,1
+q08,create animated videos with Claude,7,25,1438581120,bradford-marais/video-breakdown-skill,https://github.com/bradford-marais/video-breakdown-skill,-0.22800876200199127,1
+q08,create animated videos with Claude,8,23,1436765295,hyun2xyz/motionbricks-blender,https://github.com/hyun2xyz/motionbricks-blender,-1.7847990989685059,2
+q08,create animated videos with Claude,9,21,1438798569,evalyze-ai/yc-application-coach,https://github.com/evalyze-ai/yc-application-coach,-4.017932891845703,0
+q08,create animated videos with Claude,10,7,1433732340,beyondtahir/beyondsumi,https://github.com/beyondtahir/beyondsumi,-4.499770164489746,4
+q09,generate videos with ComfyUI,1,3,1437839481,MajoorWaldi/HyperKut-Studio,https://github.com/MajoorWaldi/HyperKut-Studio,5.832782745361328,4
+q09,generate videos with ComfyUI,2,6,1434818164,leonardofrito/Directors-Cut,https://github.com/leonardofrito/Directors-Cut,4.916783332824707,4
+q09,generate videos with ComfyUI,3,12,1439671925,Zitroffi/comfyui-element-forge,https://github.com/Zitroffi/comfyui-element-forge,4.419755935668945,3
+q09,generate videos with ComfyUI,4,4,1436127152,sintetizacom/easycomfee,https://github.com/sintetizacom/easycomfee,4.140644550323486,4
+q09,generate videos with ComfyUI,5,1,1434363347,sepiablue-ai/ComfyUI-OnePromptStoryboard,https://github.com/sepiablue-ai/ComfyUI-OnePromptStoryboard,3.6148128509521484,4
+q09,generate videos with ComfyUI,6,22,1442343163,KadoBOT/ComfyUI-H3-Continuity-Studio,https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio,3.5118954181671143,4
+q09,generate videos with ComfyUI,7,14,1437353447,Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,https://github.com/Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,3.32218074798584,2
+q09,generate videos with ComfyUI,8,17,1436797271,Songssx/ComfyUI-OpenH3-Regenerate2K,https://github.com/Songssx/ComfyUI-OpenH3-Regenerate2K,2.532977819442749,3
+q09,generate videos with ComfyUI,9,25,1437503048,rdh9616/ComfyUI-Open-H3-Regenerate,https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate,1.5560156106948853,3
+q09,generate videos with ComfyUI,10,7,1433758201,roycho87/clown_context_suite,https://github.com/roycho87/clown_context_suite,1.3389379978179932,3
+q10,convert text to speech,1,5,1433837652,MayaResearch/maya2-native,https://github.com/MayaResearch/maya2-native,-2.737484931945801,4
+q10,convert text to speech,2,20,1438194809,cclank/lanshu-openai-media-api,https://github.com/cclank/lanshu-openai-media-api,-3.9067325592041016,0
+q10,convert text to speech,3,7,1442105720,yousseifindx5/keyboard-flip,https://github.com/yousseifindx5/keyboard-flip,-4.163698673248291,0
+q10,convert text to speech,4,1,1441981645,Ramdrusmelter/windows-live-ai-caption-translator-windows,https://github.com/Ramdrusmelter/windows-live-ai-caption-translator-windows,-4.2545270919799805,0
+q10,convert text to speech,5,4,1441286710,amirrsyed/hushkey,https://github.com/amirrsyed/hushkey,-6.701661109924316,0
+q10,convert text to speech,6,6,1437820897,ELY-Open-Source/Elysian,https://github.com/ELY-Open-Source/Elysian,-7.610130310058594,0
+q10,convert text to speech,7,22,1434617967,mayukh4/jansky,https://github.com/mayukh4/jansky,-7.626504898071289,3
+q10,convert text to speech,8,8,1440038482,shraaaa17/jungook-ASCIIart,https://github.com/shraaaa17/jungook-ASCIIart,-7.711032867431641,0
+q10,convert text to speech,9,12,1442519579,SunXin121/wxcode-studio,https://github.com/SunXin121/wxcode-studio,-8.109225273132324,0
+q10,convert text to speech,10,3,1436176131,oxnw/ai-phone,https://github.com/oxnw/ai-phone,-8.158533096313477,3
+q11,make PDF files smaller,1,11,1442827313,maxwilsoneng2098t9/pdf-compressor-offline,https://github.com/maxwilsoneng2098t9/pdf-compressor-offline,2.025764226913452,4
+q11,make PDF files smaller,2,7,1436246720,hamzaabduljabbar/autoConst-smart-drawing,https://github.com/hamzaabduljabbar/autoConst-smart-drawing,-5.998411655426025,0
+q11,make PDF files smaller,3,1,1439752872,TheHritu/AssignmentWriter,https://github.com/TheHritu/AssignmentWriter,-6.613669395446777,0
+q11,make PDF files smaller,4,2,1435533356,Ping-2o/CVE-2026-112611-cg-shading,https://github.com/Ping-2o/CVE-2026-112611-cg-shading,-7.021048545837402,0
+q11,make PDF files smaller,5,17,1441998475,MacroMonetary/windows-scanned-pdf-ocr-converter-windows,https://github.com/MacroMonetary/windows-scanned-pdf-ocr-converter-windows,-7.209688186645508,0
+q11,make PDF files smaller,6,18,1434241355,shisanyue13/pdf2onenote,https://github.com/shisanyue13/pdf2onenote,-7.375322341918945,1
+q11,make PDF files smaller,7,14,1440318618,mfranzon/local-office,https://github.com/mfranzon/local-office,-7.486417770385742,0
+q11,make PDF files smaller,8,4,1441489382,FrankLyu/Optical-Layout-Designer,https://github.com/FrankLyu/Optical-Layout-Designer,-7.980815410614014,0
+q11,make PDF files smaller,9,16,1438249649,GarauGarau/GemmaDesk,https://github.com/GarauGarau/GemmaDesk,-8.08023738861084,0
+q11,make PDF files smaller,10,10,1439573589,PisenAILab/china-patent-figure-skill,https://github.com/PisenAILab/china-patent-figure-skill,-8.81674861907959,0
+q12,test a website with Claude Code,1,1,1440479764,Awa67572/awa-video-reel,https://github.com/Awa67572/awa-video-reel,2.4403295516967773,0
+q12,test a website with Claude Code,2,22,1439019907,OjasMishra32/applytwin,https://github.com/OjasMishra32/applytwin,1.137761116027832,1
+q12,test a website with Claude Code,3,11,1437796808,0-SOFT/ClaudeReset,https://github.com/0-SOFT/ClaudeReset,0.9414318203926086,0
+q12,test a website with Claude Code,4,19,1434017230,Motionsites-AI/claude-skill,https://github.com/Motionsites-AI/claude-skill,0.540208637714386,3
+q12,test a website with Claude Code,5,2,1441890278,Jakeschincariol/closer-skill,https://github.com/Jakeschincariol/closer-skill,-0.6309186220169067,2
+q12,test a website with Claude Code,6,3,1437365748,huytran1120/vie-agentic-skills,https://github.com/huytran1120/vie-agentic-skills,-3.434152603149414,4
+q12,test a website with Claude Code,7,25,1439695228,sxhxliang/gpui-liquid-glass,https://github.com/sxhxliang/gpui-liquid-glass,-3.7007670402526855,0
+q12,test a website with Claude Code,8,23,1437923362,JimmyRaoUF/academic-revision-checklist,https://github.com/JimmyRaoUF/academic-revision-checklist,-4.01934814453125,0
+q12,test a website with Claude Code,9,9,1433822915,cplj/axiocairn-mcp,https://github.com/cplj/axiocairn-mcp,-4.884698867797852,0
+q12,test a website with Claude Code,10,21,1435825856,Poushali-02/seedreach,https://github.com/Poushali-02/seedreach,-9.41285514831543,0
+q13,check how much my Steam game library is worth,1,1,1442356805,AssassinCreator/steam-stash-value-report-card,https://github.com/AssassinCreator/steam-stash-value-report-card,-0.3515453338623047,1
+q13,check how much my Steam game library is worth,2,19,1438667316,vishal-vs-1/j2me-revival,https://github.com/vishal-vs-1/j2me-revival,-8.215109825134277,0
+q13,check how much my Steam game library is worth,3,3,1434369704,Dr-Smth/OriginsLauncher,https://github.com/Dr-Smth/OriginsLauncher,-8.411948204040527,0
+q13,check how much my Steam game library is worth,4,20,1440272463,pristmc-code/game-library-renamer,https://github.com/pristmc-code/game-library-renamer,-9.379651069641113,0
+q13,check how much my Steam game library is worth,5,2,1439620729,Mabec-games/Top-Spin-4-Launcher,https://github.com/Mabec-games/Top-Spin-4-Launcher,-9.387022972106934,0
+q13,check how much my Steam game library is worth,6,4,1440270880,eliasm4r/totk-recomp-mod-manager,https://github.com/eliasm4r/totk-recomp-mod-manager,-9.476020812988281,0
+q13,check how much my Steam game library is worth,7,7,1438417663,sdkdsd/PBZ-Trainer,https://github.com/sdkdsd/PBZ-Trainer,-9.522178649902344,0
+q13,check how much my Steam game library is worth,8,16,1436597619,Mrkennyhungry/dsh-cua,https://github.com/Mrkennyhungry/dsh-cua,-9.866829872131348,0
+q13,check how much my Steam game library is worth,9,18,1434673152,nalancer08/nxnative-easy,https://github.com/nalancer08/nxnative-easy,-9.872392654418945,0
+q13,check how much my Steam game library is worth,10,17,1434380145,JGSPL-dev/sc64-A3D-library-menu,https://github.com/JGSPL-dev/sc64-A3D-library-menu,-10.017631530761719,0
+q14,save Telegram chat history to a file,1,1,1438904818,phishdestroy/TgWitness,https://github.com/phishdestroy/TgWitness,5.442999362945557,4
+q14,save Telegram chat history to a file,2,13,1440759001,mofan6/Moect,https://github.com/mofan6/Moect,-1.074851155281067,2
+q14,save Telegram chat history to a file,3,4,1434495225,0xRadikal/Free-Telegram-Proxy,https://github.com/0xRadikal/Free-Telegram-Proxy,-2.985736846923828,0
+q14,save Telegram chat history to a file,4,8,1434862232,Andreas698/glm-5.3-uncensored,https://github.com/Andreas698/glm-5.3-uncensored,-6.361546993255615,0
+q14,save Telegram chat history to a file,5,19,1441233636,Case211/avito-watch,https://github.com/Case211/avito-watch,-6.458531379699707,0
+q14,save Telegram chat history to a file,6,11,1440387487,PlayzAe/arena.ai-desktop,https://github.com/PlayzAe/arena.ai-desktop,-6.628459453582764,0
+q14,save Telegram chat history to a file,7,24,1435943174,MakkaPakka518/TG-Persona,https://github.com/MakkaPakka518/TG-Persona,-7.069548606872559,1
+q14,save Telegram chat history to a file,8,6,1441863489,justhalfbit/xiaozhi-thinksmart-client,https://github.com/justhalfbit/xiaozhi-thinksmart-client,-7.989729881286621,0
+q14,save Telegram chat history to a file,9,18,1434174377,yihua127/studentflow,https://github.com/yihua127/studentflow,-8.07351016998291,1
+q14,save Telegram chat history to a file,10,12,1434595031,dodo-labs-ai/mem-forge,https://github.com/dodo-labs-ai/mem-forge,-8.112349510192871,0
+q15,schedule posts across multiple social media accounts,1,1,1436420580,brainstormity/LightPost,https://github.com/brainstormity/LightPost,5.873768329620361,4
+q15,schedule posts across multiple social media accounts,2,5,1440445063,TinsmithConsole60/Roblox-Account-Manager-Multi-Account-Tool-2026,https://github.com/TinsmithConsole60/Roblox-Account-Manager-Multi-Account-Tool-2026,-8.623199462890625,0
+q15,schedule posts across multiple social media accounts,3,2,1435613844,hasandolmaci/YoutubeAutomation,https://github.com/hasandolmaci/YoutubeAutomation,-9.400049209594727,3
+q15,schedule posts across multiple social media accounts,4,22,1440387487,PlayzAe/arena.ai-desktop,https://github.com/PlayzAe/arena.ai-desktop,-10.065055847167969,0
+q15,schedule posts across multiple social media accounts,5,11,1437047505,yxiy171866-boop/x-twikit-mcp,https://github.com/yxiy171866-boop/x-twikit-mcp,-10.402463912963867,1
+q15,schedule posts across multiple social media accounts,6,20,1438904818,phishdestroy/TgWitness,https://github.com/phishdestroy/TgWitness,-10.482585906982422,0
+q15,schedule posts across multiple social media accounts,7,3,1436594691,johunsang/vibe-coding-news,https://github.com/johunsang/vibe-coding-news,-10.704008102416992,1
+q15,schedule posts across multiple social media accounts,8,15,1437353447,Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,https://github.com/Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,-10.905162811279297,0
+q15,schedule posts across multiple social media accounts,9,19,1438194809,cclank/lanshu-openai-media-api,https://github.com/cclank/lanshu-openai-media-api,-10.983238220214844,0
+q15,schedule posts across multiple social media accounts,10,17,1435825856,Poushali-02/seedreach,https://github.com/Poushali-02/seedreach,-11.001225471496582,0
+q16,test a trading strategy with historical data,1,3,1441140242,Shubhamkumartrichy/claude-trading-skills-india,https://github.com/Shubhamkumartrichy/claude-trading-skills-india,-5.387796401977539,1
+q16,test a trading strategy with historical data,2,4,1436497928,Prophetlab/Investor-Last-Exam,https://github.com/Prophetlab/Investor-Last-Exam,-5.987191677093506,2
+q16,test a trading strategy with historical data,3,21,1435572904,DumanHaoqian/AMA4602-Kaggle-Midterm,https://github.com/DumanHaoqian/AMA4602-Kaggle-Midterm,-7.066624641418457,0
+q16,test a trading strategy with historical data,4,5,1435623213,st1vms/AModel,https://github.com/st1vms/AModel,-7.178770065307617,2
+q16,test a trading strategy with historical data,5,14,1439885901,N1nEmAn/sapper-v2,https://github.com/N1nEmAn/sapper-v2,-8.204529762268066,0
+q16,test a trading strategy with historical data,6,9,1433990381,Adityaraj0421/dalal-street-skills,https://github.com/Adityaraj0421/dalal-street-skills,-8.491012573242188,4
+q16,test a trading strategy with historical data,7,6,1433822915,cplj/axiocairn-mcp,https://github.com/cplj/axiocairn-mcp,-8.523835182189941,2
+q16,test a trading strategy with historical data,8,16,1439453641,jialuncai/diurnix,https://github.com/jialuncai/diurnix,-9.892738342285156,0
+q16,test a trading strategy with historical data,9,8,1434808891,simonro/edge-trader-for-schwab,https://github.com/simonro/edge-trader-for-schwab,-10.065313339233398,1
+q16,test a trading strategy with historical data,10,11,1440787937,AIPMAndy/Andy-Writing-Skill,https://github.com/AIPMAndy/Andy-Writing-Skill,-10.364449501037598,0
+q17,check a website for security vulnerabilities,1,6,1435533356,Ping-2o/CVE-2026-112611-cg-shading,https://github.com/Ping-2o/CVE-2026-112611-cg-shading,-3.9838685989379883,0
+q17,check a website for security vulnerabilities,2,5,1437968143,zero-trace-usa/Zero-Trace-OT-Guard,https://github.com/zero-trace-usa/Zero-Trace-OT-Guard,-7.508186340332031,1
+q17,check a website for security vulnerabilities,3,13,1437575586,PlantCraft/PlantCraft,https://github.com/PlantCraft/PlantCraft,-8.271417617797852,0
+q17,check a website for security vulnerabilities,4,1,1435430354,TheAntitech/Anticells_Red_MCP,https://github.com/TheAntitech/Anticells_Red_MCP,-8.682735443115234,1
+q17,check a website for security vulnerabilities,5,11,1437796808,0-SOFT/ClaudeReset,https://github.com/0-SOFT/ClaudeReset,-8.879172325134277,0
+q17,check a website for security vulnerabilities,6,22,1439330075,prakhar-mathur4/sre-skills,https://github.com/prakhar-mathur4/sre-skills,-9.001043319702148,1
+q17,check a website for security vulnerabilities,7,2,1439463305,govtech-responsibleai/metis,https://github.com/govtech-responsibleai/metis,-9.594846725463867,0
+q17,check a website for security vulnerabilities,8,21,1437135366,JerryGHT04/ios-backup-station,https://github.com/JerryGHT04/ios-backup-station,-9.842855453491211,0
+q17,check a website for security vulnerabilities,9,23,1435311582,PierreTucker147/deepseek-uncensored,https://github.com/PierreTucker147/deepseek-uncensored,-9.976143836975098,0
+q17,check a website for security vulnerabilities,10,8,1438227134,pedramgholizadeh/curated-skills,https://github.com/pedramgholizadeh/curated-skills,-10.062515258789062,2
+q18,connect a smart speaker to Home Assistant,1,1,1438844339,BaggaBruh/jbl-partybox-ha,https://github.com/BaggaBruh/jbl-partybox-ha,1.0734508037567139,4
+q18,connect a smart speaker to Home Assistant,2,3,1434617967,mayukh4/jansky,https://github.com/mayukh4/jansky,-2.4968972206115723,3
+q18,connect a smart speaker to Home Assistant,3,2,1439596527,GhanshyamPaunikar/rayban-meta-god-mode,https://github.com/GhanshyamPaunikar/rayban-meta-god-mode,-2.7123823165893555,1
+q18,connect a smart speaker to Home Assistant,4,5,1439130402,the-scott-davis/netorbit,https://github.com/the-scott-davis/netorbit,-3.7822694778442383,0
+q18,connect a smart speaker to Home Assistant,5,17,1442253216,sundo99/glance-homelab,https://github.com/sundo99/glance-homelab,-4.66353178024292,1
+q18,connect a smart speaker to Home Assistant,6,16,1437174676,Eugen417/HA-Yandex-generative_ai_conversation,https://github.com/Eugen417/HA-Yandex-generative_ai_conversation,-4.863471031188965,2
+q18,connect a smart speaker to Home Assistant,7,14,1437408649,maxm/ptz-360,https://github.com/maxm/ptz-360,-4.985049724578857,0
+q18,connect a smart speaker to Home Assistant,8,21,1440254754,riddledreality/Glowcast,https://github.com/riddledreality/Glowcast,-5.2037577629089355,0
+q18,connect a smart speaker to Home Assistant,9,18,1434200053,e2ret/noema-alice,https://github.com/e2ret/noema-alice,-6.009303569793701,4
+q18,connect a smart speaker to Home Assistant,10,13,1434240066,cutzenfriend/FrameArtDash,https://github.com/cutzenfriend/FrameArtDash,-6.103929042816162,0
+q19,MiniMax coding workflow skills,1,1,1436502942,MiniMax-AI/mcode-stack,https://github.com/MiniMax-AI/mcode-stack,6.229315757751465,4
+q19,MiniMax coding workflow skills,2,5,1437503048,rdh9616/ComfyUI-Open-H3-Regenerate,https://github.com/rdh9616/ComfyUI-Open-H3-Regenerate,-0.18884627521038055,0
+q19,MiniMax coding workflow skills,3,10,1441664594,lixiaoxiao9888-create/forest-laoli-h3,https://github.com/lixiaoxiao9888-create/forest-laoli-h3,-0.5796133279800415,0
+q19,MiniMax coding workflow skills,4,8,1436797271,Songssx/ComfyUI-OpenH3-Regenerate2K,https://github.com/Songssx/ComfyUI-OpenH3-Regenerate2K,-0.5873697996139526,0
+q19,MiniMax coding workflow skills,5,6,1439837885,BennyDaBall930/ComfyUI-Open-H3-FaceRegion,https://github.com/BennyDaBall930/ComfyUI-Open-H3-FaceRegion,-1.048364281654358,0
+q19,MiniMax coding workflow skills,6,12,1439140677,matlowai/ComfyUI-Dials,https://github.com/matlowai/ComfyUI-Dials,-1.1129695177078247,0
+q19,MiniMax coding workflow skills,7,2,1434660488,chenthedesignmaker/ComfyUI-Picky,https://github.com/chenthedesignmaker/ComfyUI-Picky,-2.085498571395874,0
+q19,MiniMax coding workflow skills,8,3,1435401675,dseditor/minimax-h3-colab,https://github.com/dseditor/minimax-h3-colab,-2.6209640502929688,0
+q19,MiniMax coding workflow skills,9,19,1436559096,win4r/video-director,https://github.com/win4r/video-director,-3.3956313133239746,0
+q19,MiniMax coding workflow skills,10,17,1437353447,Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,https://github.com/Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt,-3.755797863006592,0
+q20,send API requests from the terminal,1,1,1439412013,4yk5/Ghostman,https://github.com/4yk5/Ghostman,-1.7137067317962646,4
+q20,send API requests from the terminal,2,14,1436280827,zamirka/wfwatch,https://github.com/zamirka/wfwatch,-3.754971504211426,0
+q20,send API requests from the terminal,3,11,1435854367,beejmaxx/awesome-rex,https://github.com/beejmaxx/awesome-rex,-4.522851467132568,0
+q20,send API requests from the terminal,4,6,1435825856,Poushali-02/seedreach,https://github.com/Poushali-02/seedreach,-4.604674339294434,0
+q20,send API requests from the terminal,5,15,1438172891,Pranjal2041/swarmchat,https://github.com/Pranjal2041/swarmchat,-5.146938323974609,1
+q20,send API requests from the terminal,6,19,1435949253,stoyan-stoyanov/wavefunction,https://github.com/stoyan-stoyanov/wavefunction,-5.682789325714111,0
+q20,send API requests from the terminal,7,10,1438581312,levzb/psst,https://github.com/levzb/psst,-5.763357639312744,1
+q20,send API requests from the terminal,8,20,1434401460,Czyl9323/RunChime,https://github.com/Czyl9323/RunChime,-6.603085517883301,1
+q20,send API requests from the terminal,9,18,1442356805,AssassinCreator/steam-stash-value-report-card,https://github.com/AssassinCreator/steam-stash-value-report-card,-6.989281177520752,0
+q20,send API requests from the terminal,10,13,1438715383,openfireflyboy/catalyst-automation-agent,https://github.com/openfireflyboy/catalyst-automation-agent,-7.076642036437988,0
+q21,Neural networks with Python and PyTorch,1,5,1440248149,kerlenton/bootgpt,https://github.com/kerlenton/bootgpt,-3.8927814960479736,3
+q21,Neural networks with Python and PyTorch,2,1,1435494084,moiseshorta/neural-play,https://github.com/moiseshorta/neural-play,-4.699467658996582,3
+q21,Neural networks with Python and PyTorch,3,2,1440209983,pwikiayus/BlendGAN,https://github.com/pwikiayus/BlendGAN,-5.021130084991455,4
+q21,Neural networks with Python and PyTorch,4,9,1442452141,12sqawdwq/FlyHead,https://github.com/12sqawdwq/FlyHead,-6.174925804138184,4
+q21,Neural networks with Python and PyTorch,5,4,1435865431,stmorgenstern/diff-soup,https://github.com/stmorgenstern/diff-soup,-6.48996114730835,3
+q21,Neural networks with Python and PyTorch,6,18,1433971089,RUC-TrustworthyAI/Neuron-Microscope,https://github.com/RUC-TrustworthyAI/Neuron-Microscope,-6.535834312438965,4
+q21,Neural networks with Python and PyTorch,7,13,1434733998,ischencheng/int8-kvcache,https://github.com/ischencheng/int8-kvcache,-6.96766471862793,4
+q21,Neural networks with Python and PyTorch,8,15,1433999961,int-lee/TEM,https://github.com/int-lee/TEM,-7.501913547515869,4
+q21,Neural networks with Python and PyTorch,9,24,1433801185,jlcjak/neurband,https://github.com/jlcjak/neurband,-7.5257768630981445,1
+q21,Neural networks with Python and PyTorch,10,16,1436212879,google-deepmind/hope,https://github.com/google-deepmind/hope,-7.660258769989014,2
+q22,Node.js projects for building conversational chatbots,1,3,1435949253,stoyan-stoyanov/wavefunction,https://github.com/stoyan-stoyanov/wavefunction,-2.8096671104431152,3
+q22,Node.js projects for building conversational chatbots,2,1,1435204224,GTAI-1/guney-motion-kit,https://github.com/GTAI-1/guney-motion-kit,-5.218533039093018,0
+q22,Node.js projects for building conversational chatbots,3,9,1434244634,waseemnasir2k26/sitebot-in-a-box,https://github.com/waseemnasir2k26/sitebot-in-a-box,-5.554927825927734,3
+q22,Node.js projects for building conversational chatbots,4,6,1438799814,atlasimp/Style_Atlas,https://github.com/atlasimp/Style_Atlas,-5.7161030769348145,0
+q22,Node.js projects for building conversational chatbots,5,4,1437404645,papisoV/Selenequant,https://github.com/papisoV/Selenequant,-5.821455955505371,1
+q22,Node.js projects for building conversational chatbots,6,19,1436704932,Wiselnn570/Co-Design-Bench,https://github.com/Wiselnn570/Co-Design-Bench,-6.842835426330566,0
+q22,Node.js projects for building conversational chatbots,7,5,1434311397,higurashi-ai/FastDialogueSidon,https://github.com/higurashi-ai/FastDialogueSidon,-7.5095534324646,1
+q22,Node.js projects for building conversational chatbots,8,17,1437949596,amirh00sain/spiderpanel_zerops,https://github.com/amirh00sain/spiderpanel_zerops,-7.950806617736816,0
+q22,Node.js projects for building conversational chatbots,9,16,1436919818,canyueY/dsh-mnemosyne,https://github.com/canyueY/dsh-mnemosyne,-7.95450496673584,1
+q22,Node.js projects for building conversational chatbots,10,11,1435718293,Er2oneousbit/claude-code-game-kit,https://github.com/Er2oneousbit/claude-code-game-kit,-8.45659065246582,1
+q23,PyTorch object detection in images,1,1,1433827038,lyf0801/ST-SAM3,https://github.com/lyf0801/ST-SAM3,1.4807713031768799,2
+q23,PyTorch object detection in images,2,2,1437555556,speridlabs/idol-sdk,https://github.com/speridlabs/idol-sdk,-0.41209015250205994,1
+q23,PyTorch object detection in images,3,12,1440209983,pwikiayus/BlendGAN,https://github.com/pwikiayus/BlendGAN,-2.9154720306396484,1
+q23,PyTorch object detection in images,4,5,1439453641,jialuncai/diurnix,https://github.com/jialuncai/diurnix,-3.242851734161377,0
+q23,PyTorch object detection in images,5,6,1438106801,subin6/hope,https://github.com/subin6/hope,-3.667712688446045,2
+q23,PyTorch object detection in images,6,4,1435225279,Sirui-Xu/InterPrior,https://github.com/Sirui-Xu/InterPrior,-4.807259559631348,1
+q23,PyTorch object detection in images,7,21,1442452141,12sqawdwq/FlyHead,https://github.com/12sqawdwq/FlyHead,-6.264154434204102,0
+q23,PyTorch object detection in images,8,3,1434885482,watt-mind/pii-guard,https://github.com/watt-mind/pii-guard,-6.277842998504639,2
+q23,PyTorch object detection in images,9,13,1437515128,Burgstall-labs/ComfyUI-SpEdE,https://github.com/Burgstall-labs/ComfyUI-SpEdE,-7.789405822753906,2
+q23,PyTorch object detection in images,10,18,1438944068,Nynxz/ComfyUI-Idol,https://github.com/Nynxz/ComfyUI-Idol,-8.963309288024902,1
+q24,PyTorch time series forecasting,1,21,1436445831,aa1143/NamiGPT,https://github.com/aa1143/NamiGPT,-4.022657871246338,0
+q24,PyTorch time series forecasting,2,25,1442036344,profileinsight/profileinsight,https://github.com/profileinsight/profileinsight,-4.282059192657471,0
+q24,PyTorch time series forecasting,3,14,1439683917,OamIcs/NablaEngine,https://github.com/OamIcs/NablaEngine,-4.480602741241455,1
+q24,PyTorch time series forecasting,4,22,1434733998,ischencheng/int8-kvcache,https://github.com/ischencheng/int8-kvcache,-5.1569623947143555,2
+q24,PyTorch time series forecasting,5,3,1433804344,CumulusAlpha/Dex-Supermimic,https://github.com/CumulusAlpha/Dex-Supermimic,-5.629098892211914,2
+q24,PyTorch time series forecasting,6,16,1437555556,speridlabs/idol-sdk,https://github.com/speridlabs/idol-sdk,-6.12921142578125,0
+q24,PyTorch time series forecasting,7,19,1435861802,ScottDuncanAI/HistorianSim,https://github.com/ScottDuncanAI/HistorianSim,-7.871949195861816,1
+q24,PyTorch time series forecasting,8,4,1435513727,gaoxiang12/ga-wm,https://github.com/gaoxiang12/ga-wm,-8.416193962097168,2
+q24,PyTorch time series forecasting,9,12,1436108666,AlpinDale/foidfinder,https://github.com/AlpinDale/foidfinder,-9.285074234008789,0
+q24,PyTorch time series forecasting,10,11,1437273233,hongfu001/OpenPPI,https://github.com/hongfu001/OpenPPI,-9.523229598999023,0
+q25,PDF question-answering chatbots,1,4,1434244634,waseemnasir2k26/sitebot-in-a-box,https://github.com/waseemnasir2k26/sitebot-in-a-box,0.6700254082679749,2
+q25,PDF question-answering chatbots,2,20,1434241355,shisanyue13/pdf2onenote,https://github.com/shisanyue13/pdf2onenote,-7.040726184844971,1
+q25,PDF question-answering chatbots,3,22,1440879836,WANGXIN-567/weread-book-exporter,https://github.com/WANGXIN-567/weread-book-exporter,-7.5713701248168945,1
+q25,PDF question-answering chatbots,4,5,1434126522,xyl-0216/prism-research,https://github.com/xyl-0216/prism-research,-7.741055488586426,4
+q25,PDF question-answering chatbots,5,1,1436497928,Prophetlab/Investor-Last-Exam,https://github.com/Prophetlab/Investor-Last-Exam,-8.017919540405273,1
+q25,PDF question-answering chatbots,6,23,1441216741,R238Company/meu-emprego-novo,https://github.com/R238Company/meu-emprego-novo,-8.725772857666016,1
+q25,PDF question-answering chatbots,7,7,1439414830,Madhukumar511/Agentic-Helper,https://github.com/Madhukumar511/Agentic-Helper,-8.954767227172852,0
+q25,PDF question-answering chatbots,8,12,1437820897,ELY-Open-Source/Elysian,https://github.com/ELY-Open-Source/Elysian,-9.039460182189941,2
+q25,PDF question-answering chatbots,9,2,1438055544,anteriorai/symbolic-reasoning,https://github.com/anteriorai/symbolic-reasoning,-9.212526321411133,0
+q25,PDF question-answering chatbots,10,3,1436300049,jaeggerr/seqtrak-docs,https://github.com/jaeggerr/seqtrak-docs,-9.530826568603516,1
+q26,LangGraph projects for coordinating multiple AI agents,1,5,1439672647,DomynAI/domyn-agents,https://github.com/DomynAI/domyn-agents,-0.15380997955799103,3
+q26,LangGraph projects for coordinating multiple AI agents,2,15,1439414830,Madhukumar511/Agentic-Helper,https://github.com/Madhukumar511/Agentic-Helper,-0.8572995662689209,0
+q26,LangGraph projects for coordinating multiple AI agents,3,3,1440014949,nbn07/agent-tracedown,https://github.com/nbn07/agent-tracedown,-1.335412621498108,1
+q26,LangGraph projects for coordinating multiple AI agents,4,6,1434466877,xxPcy/PharmaLLM-Agent,https://github.com/xxPcy/PharmaLLM-Agent,-1.4317522048950195,2
+q26,LangGraph projects for coordinating multiple AI agents,5,14,1433802273,olamlabs/harbor-multiagent,https://github.com/olamlabs/harbor-multiagent,-1.5274395942687988,3
+q26,LangGraph projects for coordinating multiple AI agents,6,4,1434014668,thecatcarryingakeyboard/EvidenceGraphAgent,https://github.com/thecatcarryingakeyboard/EvidenceGraphAgent,-2.358920097351074,2
+q26,LangGraph projects for coordinating multiple AI agents,7,13,1438428788,kumarshreshtha/protuna,https://github.com/kumarshreshtha/protuna,-4.375986099243164,0
+q26,LangGraph projects for coordinating multiple AI agents,8,11,1439106411,Alpha-Park/genpark-agent-deep-research-fact-checker-skill,https://github.com/Alpha-Park/genpark-agent-deep-research-fact-checker-skill,-6.312792778015137,0
+q26,LangGraph projects for coordinating multiple AI agents,9,24,1437449722,saksham10arora-dotcom/everything-claude-codex,https://github.com/saksham10arora-dotcom/everything-claude-codex,-6.961406707763672,2
+q26,LangGraph projects for coordinating multiple AI agents,10,21,1435438541,didi/helixharness,https://github.com/didi/helixharness,-7.063176155090332,2
+q27,Python projects using PostgreSQL,1,3,1437350211,Muhammadatef/gunners-analysis,https://github.com/Muhammadatef/gunners-analysis,2.8065757751464844,4
+q27,Python projects using PostgreSQL,2,2,1439726071,gh9ko8y/graphmemory,https://github.com/gh9ko8y/graphmemory,-2.2596933841705322,4
+q27,Python projects using PostgreSQL,3,7,1436400645,Sandloom-dev/sandloom,https://github.com/Sandloom-dev/sandloom,-3.784252643585205,4
+q27,Python projects using PostgreSQL,4,8,1434287091,Pythondeveloper6/redline,https://github.com/Pythondeveloper6/redline,-5.815532684326172,4
+q27,Python projects using PostgreSQL,5,21,1439763691,test-bit-sys/algeria-geo,https://github.com/test-bit-sys/algeria-geo,-8.275493621826172,1
+q27,Python projects using PostgreSQL,6,14,1436797271,Songssx/ComfyUI-OpenH3-Regenerate2K,https://github.com/Songssx/ComfyUI-OpenH3-Regenerate2K,-8.35519027709961,1
+q27,Python projects using PostgreSQL,7,15,1438962112,0xZyyz/ctfd-warden,https://github.com/0xZyyz/ctfd-warden,-8.66433334350586,3
+q27,Python projects using PostgreSQL,8,18,1438712489,Jwkrabe94/play-scala-adminlte-starter,https://github.com/Jwkrabe94/play-scala-adminlte-starter,-8.799720764160156,1
+q27,Python projects using PostgreSQL,9,4,1434466877,xxPcy/PharmaLLM-Agent,https://github.com/xxPcy/PharmaLLM-Agent,-8.977871894836426,4
+q27,Python projects using PostgreSQL,10,24,1436300049,jaeggerr/seqtrak-docs,https://github.com/jaeggerr/seqtrak-docs,-8.991823196411133,1
+q28,projects combining LangChain and FastAPI,1,2,1436175031,fatihfurkan46/SignalWeave,https://github.com/fatihfurkan46/SignalWeave,-2.0944442749023438,0
+q28,projects combining LangChain and FastAPI,2,19,1441381090,Bowen1314/zai-batch-register,https://github.com/Bowen1314/zai-batch-register,-3.867856025695801,1
+q28,projects combining LangChain and FastAPI,3,12,1434287091,Pythondeveloper6/redline,https://github.com/Pythondeveloper6/redline,-4.64820671081543,1
+q28,projects combining LangChain and FastAPI,4,10,1439672647,DomynAI/domyn-agents,https://github.com/DomynAI/domyn-agents,-6.044565677642822,3
+q28,projects combining LangChain and FastAPI,5,15,1434066609,mouseart2025/AI-Reader-V2,https://github.com/mouseart2025/AI-Reader-V2,-6.682029724121094,1
+q28,projects combining LangChain and FastAPI,6,20,1437350211,Muhammadatef/gunners-analysis,https://github.com/Muhammadatef/gunners-analysis,-6.885442733764648,1
+q28,projects combining LangChain and FastAPI,7,23,1438529097,jjs202210-jpg/dashi-wo-wu-le,https://github.com/jjs202210-jpg/dashi-wo-wu-le,-7.216166973114014,4
+q28,projects combining LangChain and FastAPI,8,4,1436597619,Mrkennyhungry/dsh-cua,https://github.com/Mrkennyhungry/dsh-cua,-7.546233654022217,1
+q28,projects combining LangChain and FastAPI,9,18,1439312674,win4r/unlimited-ocr2-webui,https://github.com/win4r/unlimited-ocr2-webui,-7.787720680236816,1
+q28,projects combining LangChain and FastAPI,10,6,1435949253,stoyan-stoyanov/wavefunction,https://github.com/stoyan-stoyanov/wavefunction,-8.574911117553711,4
+q29,JavaScript projects for image classification,1,23,1435797746,haoyu-agent/SceneEvolve_Code,https://github.com/haoyu-agent/SceneEvolve_Code,-2.916978597640991,0
+q29,JavaScript projects for image classification,2,15,1439312674,win4r/unlimited-ocr2-webui,https://github.com/win4r/unlimited-ocr2-webui,-3.8808822631835938,1
+q29,JavaScript projects for image classification,3,20,1434299706,liankong233/RXEngine,https://github.com/liankong233/RXEngine,-5.2290544509887695,0
+q29,JavaScript projects for image classification,4,12,1434082430,soasme/small-python,https://github.com/soasme/small-python,-6.132237434387207,0
+q29,JavaScript projects for image classification,5,18,1437817670,BH-Gong/IMM-SafeAngel,https://github.com/BH-Gong/IMM-SafeAngel,-7.241244316101074,0
+q29,JavaScript projects for image classification,6,9,1440209531,pwikiayus/JavascriptSubtitlesOctopus,https://github.com/pwikiayus/JavascriptSubtitlesOctopus,-7.500650405883789,0
+q29,JavaScript projects for image classification,7,6,1438393375,ANJANAK634/telco-churn-prediction,https://github.com/ANJANAK634/telco-churn-prediction,-7.649764060974121,0
+q29,JavaScript projects for image classification,8,1,1434818164,leonardofrito/Directors-Cut,https://github.com/leonardofrito/Directors-Cut,-7.873560905456543,1
+q29,JavaScript projects for image classification,9,21,1435484255,zhtyyx/codex-seo,https://github.com/zhtyyx/codex-seo,-8.103429794311523,0
+q29,JavaScript projects for image classification,10,14,1435572904,DumanHaoqian/AMA4602-Kaggle-Midterm,https://github.com/DumanHaoqian/AMA4602-Kaggle-Midterm,-8.24142074584961,0
+q30,Python projects for answering database questions,1,12,1437404645,papisoV/Selenequant,https://github.com/papisoV/Selenequant,1.8194913864135742,1
+q30,Python projects for answering database questions,2,1,1438055544,anteriorai/symbolic-reasoning,https://github.com/anteriorai/symbolic-reasoning,-4.196015357971191,0
+q30,Python projects for answering database questions,3,21,1437350211,Muhammadatef/gunners-analysis,https://github.com/Muhammadatef/gunners-analysis,-4.722596168518066,4
+q30,Python projects for answering database questions,4,6,1440994928,wmahfoudh/okf,https://github.com/wmahfoudh/okf,-5.491898536682129,2
+q30,Python projects for answering database questions,5,11,1434601956,0xC00BE/rsb-lab,https://github.com/0xC00BE/rsb-lab,-6.993045806884766,0
+q30,Python projects for answering database questions,6,16,1441141014,rclab-auth/csi-mcp,https://github.com/rclab-auth/csi-mcp,-7.013216495513916,2
+q30,Python projects for answering database questions,7,17,1440318618,mfranzon/local-office,https://github.com/mfranzon/local-office,-7.61358642578125,1
+q30,Python projects for answering database questions,8,4,1434450503,kirstenhosic/user-research-assistant,https://github.com/kirstenhosic/user-research-assistant,-8.368551254272461,0
+q30,Python projects for answering database questions,9,3,1436942344,KunalGolaIBM/IBM_Db2_TechX_Project_Submission,https://github.com/KunalGolaIBM/IBM_Db2_TechX_Project_Submission,-8.953872680664062,1
+q30,Python projects for answering database questions,10,24,1435168495,leroy989/ComfyUI-MOSS-QwenVL-Layout,https://github.com/leroy989/ComfyUI-MOSS-QwenVL-Layout,-9.76820182800293,0
+q31,Natural language to SQL,1,22,1433828396,manongshi/LookForBoss,https://github.com/manongshi/LookForBoss,-6.020366668701172,0
+q31,Natural language to SQL,2,20,1438393383,serenaesteve/sbd,https://github.com/serenaesteve/sbd,-7.852084636688232,2
+q31,Natural language to SQL,3,11,1434014668,thecatcarryingakeyboard/EvidenceGraphAgent,https://github.com/thecatcarryingakeyboard/EvidenceGraphAgent,-7.964003562927246,2
+q31,Natural language to SQL,4,10,1434417269,vasilievyakov/desk-research-ai-public,https://github.com/vasilievyakov/desk-research-ai-public,-7.997489929199219,0
+q31,Natural language to SQL,5,9,1439841065,openrobokit/roboskills,https://github.com/openrobokit/roboskills,-8.720614433288574,0
+q31,Natural language to SQL,6,14,1435123267,alphaparkinc/genpark-ctrip-itinerary-dag-optimizer-skill,https://github.com/alphaparkinc/genpark-ctrip-itinerary-dag-optimizer-skill,-8.72398567199707,0
+q31,Natural language to SQL,7,18,1435650920,X-EraAI/e05,https://github.com/X-EraAI/e05,-8.811753273010254,0
+q31,Natural language to SQL,8,13,1437281309,DataCraftersLab/craftys-fabric-skills,https://github.com/DataCraftersLab/craftys-fabric-skills,-8.970131874084473,1
+q31,Natural language to SQL,9,16,1439726071,gh9ko8y/graphmemory,https://github.com/gh9ko8y/graphmemory,-9.042610168457031,1
+q31,Natural language to SQL,10,2,1433837652,MayaResearch/maya2-native,https://github.com/MayaResearch/maya2-native,-9.115607261657715,0
+q32,anomaly detection for time series data,1,6,1435861802,ScottDuncanAI/HistorianSim,https://github.com/ScottDuncanAI/HistorianSim,-1.1190240383148193,2
+q32,anomaly detection for time series data,2,1,1439453641,jialuncai/diurnix,https://github.com/jialuncai/diurnix,-3.5033137798309326,1
+q32,anomaly detection for time series data,3,14,1436108666,AlpinDale/foidfinder,https://github.com/AlpinDale/foidfinder,-8.621561050415039,0
+q32,anomaly detection for time series data,4,3,1442528814,alphaparkinc/genpark-personal-agent-ventilatory-equivalent-ve-vco2-efficiency-skill,https://github.com/alphaparkinc/genpark-personal-agent-ventilatory-equivalent-ve-vco2-efficiency-skill,-8.844350814819336,1
+q32,anomaly detection for time series data,5,4,1442529249,Alpha-Park/genpark-personal-agent-ventilatory-equivalent-ve-vco2-efficiency-skill,https://github.com/Alpha-Park/genpark-personal-agent-ventilatory-equivalent-ve-vco2-efficiency-skill,-8.844350814819336,1
+q32,anomaly detection for time series data,6,18,1435137714,openJiuwen-ai/agent-security,https://github.com/openJiuwen-ai/agent-security,-9.074607849121094,1
+q32,anomaly detection for time series data,7,2,1436345918,infosecn1nja/agentwall,https://github.com/infosecn1nja/agentwall,-9.740886688232422,4
+q32,anomaly detection for time series data,8,13,1437273233,hongfu001/OpenPPI,https://github.com/hongfu001/OpenPPI,-10.248859405517578,1
+q32,anomaly detection for time series data,9,5,1439915579,xen0bit/netprobe-cve-2026-98432,https://github.com/xen0bit/netprobe-cve-2026-98432,-10.375578880310059,0
+q32,anomaly detection for time series data,10,16,1437404645,papisoV/Selenequant,https://github.com/papisoV/Selenequant,-10.494537353515625,1
+q33,Semantic search with embeddings,1,1,1438249649,GarauGarau/GemmaDesk,https://github.com/GarauGarau/GemmaDesk,6.01938533782959,4
+q33,Semantic search with embeddings,2,2,1434681806,jcthrash/rss_agent_claude,https://github.com/jcthrash/rss_agent_claude,1.9742329120635986,4
+q33,Semantic search with embeddings,3,13,1434244634,waseemnasir2k26/sitebot-in-a-box,https://github.com/waseemnasir2k26/sitebot-in-a-box,-5.083042144775391,4
+q33,Semantic search with embeddings,4,11,1436686880,DicksonWu654/web3-audit-findings,https://github.com/DicksonWu654/web3-audit-findings,-6.909741401672363,1
+q33,Semantic search with embeddings,5,3,1435990578,hustvl/FVQ,https://github.com/hustvl/FVQ,-7.312573432922363,0
+q33,Semantic search with embeddings,6,20,1439217559,shinefuer/frugent,https://github.com/shinefuer/frugent,-7.562857151031494,2
+q33,Semantic search with embeddings,7,17,1437281309,DataCraftersLab/craftys-fabric-skills,https://github.com/DataCraftersLab/craftys-fabric-skills,-7.99188232421875,0
+q33,Semantic search with embeddings,8,4,1435177059,MUSE-AI-Lab/ReMCTS,https://github.com/MUSE-AI-Lab/ReMCTS,-8.447965621948242,2
+q33,Semantic search with embeddings,9,18,1436445824,dyl-joseph/auto-robo-pipeline,https://github.com/dyl-joseph/auto-robo-pipeline,-8.461533546447754,0
+q33,Semantic search with embeddings,10,19,1436109258,thezolon/tiiny-api-notes,https://github.com/thezolon/tiiny-api-notes,-8.849754333496094,1
+q34,Text-to-3D generation,1,1,1434335249,deepopen-com/deepopen-3d-webs,https://github.com/deepopen-com/deepopen-3d-webs,0.19526544213294983,3
+q34,Text-to-3D generation,2,5,1441339520,camenduru/VRMHairMaker,https://github.com/camenduru/VRMHairMaker,-4.07529354095459,2
+q34,Text-to-3D generation,3,2,1434082460,Supra-3D/PhysAg3D,https://github.com/Supra-3D/PhysAg3D,-5.336924076080322,2
+q34,Text-to-3D generation,4,12,1438612984,leggedrobotics/egohtr,https://github.com/leggedrobotics/egohtr,-5.360504627227783,2
+q34,Text-to-3D generation,5,19,1437247772,MUSE-AI-Lab/Concept-Brittleness,https://github.com/MUSE-AI-Lab/Concept-Brittleness,-5.434658050537109,0
+q34,Text-to-3D generation,6,4,1434363347,sepiablue-ai/ComfyUI-OnePromptStoryboard,https://github.com/sepiablue-ai/ComfyUI-OnePromptStoryboard,-6.413650035858154,0
+q34,Text-to-3D generation,7,3,1438661890,JuneYaooo/rea-video,https://github.com/JuneYaooo/rea-video,-6.468587875366211,0
+q34,Text-to-3D generation,8,16,1434380145,JGSPL-dev/sc64-A3D-library-menu,https://github.com/JGSPL-dev/sc64-A3D-library-menu,-6.7568135261535645,0
+q34,Text-to-3D generation,9,25,1440225831,Theoxmotion/whatif-3d-studio,https://github.com/Theoxmotion/whatif-3d-studio,-7.164191246032715,4
+q34,Text-to-3D generation,10,22,1438717707,unjustodin/Zenith,https://github.com/unjustodin/Zenith,-7.577169418334961,0
+q35,LangChain document summarization,1,4,1436175031,fatihfurkan46/SignalWeave,https://github.com/fatihfurkan46/SignalWeave,-2.0834245681762695,0
+q35,LangChain document summarization,2,14,1435997055,langchain-samples/agent-evals-101-webinar,https://github.com/langchain-samples/agent-evals-101-webinar,-2.640868663787842,0
+q35,LangChain document summarization,3,6,1439672647,DomynAI/domyn-agents,https://github.com/DomynAI/domyn-agents,-6.585934162139893,1
+q35,LangChain document summarization,4,7,1440014949,nbn07/agent-tracedown,https://github.com/nbn07/agent-tracedown,-7.743006229400635,0
+q35,LangChain document summarization,5,2,1434126522,xyl-0216/prism-research,https://github.com/xyl-0216/prism-research,-8.738637924194336,4
+q35,LangChain document summarization,6,22,1435144500,meta-models/legal-agent-workshop,https://github.com/meta-models/legal-agent-workshop,-9.791930198669434,2
+q35,LangChain document summarization,7,25,1434885482,watt-mind/pii-guard,https://github.com/watt-mind/pii-guard,-9.892500877380371,0
+q35,LangChain document summarization,8,12,1434863122,sybil-solutions/all-historical-evidence-of-jesus-christ,https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ,-10.084403991699219,0
+q35,LangChain document summarization,9,18,1433748545,jangtrinh/design-os-vietnamese,https://github.com/jangtrinh/design-os-vietnamese,-10.287230491638184,0
+q35,LangChain document summarization,10,11,1439465714,jiassia/manuweave,https://github.com/jiassia/manuweave,-10.330230712890625,0
+q36,Multi-agent debate,1,2,1433802273,olamlabs/harbor-multiagent,https://github.com/olamlabs/harbor-multiagent,0.4863708019256592,2
+q36,Multi-agent debate,2,1,1442618140,atlasray66-collab/agent-dlm-skills,https://github.com/atlasray66-collab/agent-dlm-skills,-1.6453707218170166,1
+q36,Multi-agent debate,3,4,1439106411,Alpha-Park/genpark-agent-deep-research-fact-checker-skill,https://github.com/Alpha-Park/genpark-agent-deep-research-fact-checker-skill,-2.0829272270202637,1
+q36,Multi-agent debate,4,9,1437663717,Soda-null/multi-agent-repo-protocol,https://github.com/Soda-null/multi-agent-repo-protocol,-2.7427666187286377,1
+q36,Multi-agent debate,5,7,1440296523,byigorduvanov/claude-adaptive-orchestration,https://github.com/byigorduvanov/claude-adaptive-orchestration,-2.9160704612731934,2
+q36,Multi-agent debate,6,24,1438019065,calesthio/OpenFusion,https://github.com/calesthio/OpenFusion,-2.972454309463501,2
+q36,Multi-agent debate,7,6,1439414830,Madhukumar511/Agentic-Helper,https://github.com/Madhukumar511/Agentic-Helper,-4.2214179039001465,0
+q36,Multi-agent debate,8,10,1439885901,N1nEmAn/sapper-v2,https://github.com/N1nEmAn/sapper-v2,-4.807391166687012,1
+q36,Multi-agent debate,9,5,1435725416,Wayan123/multi-plc-agent,https://github.com/Wayan123/multi-plc-agent,-5.001892566680908,0
+q36,Multi-agent debate,10,13,1438456201,alphaparkinc/openclaw-genpark-negotiator,https://github.com/alphaparkinc/openclaw-genpark-negotiator,-5.146555423736572,1
+q37,Multi-agent task planning,1,13,1433802273,olamlabs/harbor-multiagent,https://github.com/olamlabs/harbor-multiagent,3.022843360900879,2
+q37,Multi-agent task planning,2,20,1440296523,byigorduvanov/claude-adaptive-orchestration,https://github.com/byigorduvanov/claude-adaptive-orchestration,1.193211555480957,3
+q37,Multi-agent task planning,3,25,1437663717,Soda-null/multi-agent-repo-protocol,https://github.com/Soda-null/multi-agent-repo-protocol,-0.7479735612869263,4
+q37,Multi-agent task planning,4,3,1439414830,Madhukumar511/Agentic-Helper,https://github.com/Madhukumar511/Agentic-Helper,-1.7598270177841187,1
+q37,Multi-agent task planning,5,9,1435123267,alphaparkinc/genpark-ctrip-itinerary-dag-optimizer-skill,https://github.com/alphaparkinc/genpark-ctrip-itinerary-dag-optimizer-skill,-3.123659610748291,1
+q37,Multi-agent task planning,6,6,1439453641,jialuncai/diurnix,https://github.com/jialuncai/diurnix,-3.3544890880584717,2
+q37,Multi-agent task planning,7,5,1434174377,yihua127/studentflow,https://github.com/yihua127/studentflow,-5.222686767578125,4
+q37,Multi-agent task planning,8,7,1442242208,Liam-magicbook/pad,https://github.com/Liam-magicbook/pad,-6.098907470703125,2
+q37,Multi-agent task planning,9,23,1437412950,aicodeking/deepseek-stack,https://github.com/aicodeking/deepseek-stack,-6.886545181274414,4
+q37,Multi-agent task planning,10,4,1434971640,devMarksKnobb/OllamaCode,https://github.com/devMarksKnobb/OllamaCode,-6.9331159591674805,0
+q38,MCP database tools,1,23,1435430354,TheAntitech/Anticells_Red_MCP,https://github.com/TheAntitech/Anticells_Red_MCP,2.7224719524383545,3
+q38,MCP database tools,2,1,1441141014,rclab-auth/csi-mcp,https://github.com/rclab-auth/csi-mcp,2.1318957805633545,4
+q38,MCP database tools,3,3,1434299706,liankong233/RXEngine,https://github.com/liankong233/RXEngine,-0.3794277310371399,0
+q38,MCP database tools,4,2,1436536983,danisec/hoyolab-mcp,https://github.com/danisec/hoyolab-mcp,-0.4224478602409363,0
+q38,MCP database tools,5,24,1439105009,Alpha-Park/genpark-agent-prd-spec-synthesizer-skill,https://github.com/Alpha-Park/genpark-agent-prd-spec-synthesizer-skill,-1.2447519302368164,1
+q38,MCP database tools,6,21,1435423403,sepehr071/iran-gold-mcp,https://github.com/sepehr071/iran-gold-mcp,-1.9580769538879395,1
+q38,MCP database tools,7,4,1438055544,anteriorai/symbolic-reasoning,https://github.com/anteriorai/symbolic-reasoning,-4.136283874511719,1
+q38,MCP database tools,8,9,1440014949,nbn07/agent-tracedown,https://github.com/nbn07/agent-tracedown,-4.345596790313721,1
+q38,MCP database tools,9,8,1437820897,ELY-Open-Source/Elysian,https://github.com/ELY-Open-Source/Elysian,-4.355833053588867,4
+q38,MCP database tools,10,5,1437185479,m19o/NightAgents,https://github.com/m19o/NightAgents,-4.3846516609191895,4
+q39,Python recommendation system,1,6,1442900335,bryllim/fun-sfx,https://github.com/bryllim/fun-sfx,-5.379300117492676,1
+q39,Python recommendation system,2,3,1435430354,TheAntitech/Anticells_Red_MCP,https://github.com/TheAntitech/Anticells_Red_MCP,-6.966265678405762,0
+q39,Python recommendation system,3,17,1436918920,DSH-Raising-Plan/dsh-mnemosyne,https://github.com/DSH-Raising-Plan/dsh-mnemosyne,-8.616947174072266,0
+q39,Python recommendation system,4,2,1434454943,Beakpoint-Insights/roost,https://github.com/Beakpoint-Insights/roost,-9.811442375183105,0
+q39,Python recommendation system,5,8,1435540872,Visiblechesalvage/PUBG-FPS-Optimizer,https://github.com/Visiblechesalvage/PUBG-FPS-Optimizer,-9.941551208496094,0
+q39,Python recommendation system,6,23,1440106259,QuantumBladesmith/FPS-Optimizer-Universal-Game-Performance-Booster-2026,https://github.com/QuantumBladesmith/FPS-Optimizer-Universal-Game-Performance-Booster-2026,-10.036603927612305,0
+q39,Python recommendation system,7,21,1442499170,davidlopez-x05x8/minecraft-aim-assist,https://github.com/davidlopez-x05x8/minecraft-aim-assist,-10.122697830200195,0
+q39,Python recommendation system,8,19,1438712489,Jwkrabe94/play-scala-adminlte-starter,https://github.com/Jwkrabe94/play-scala-adminlte-starter,-10.133888244628906,0
+q39,Python recommendation system,9,11,1440783616,redjellyfishrampart/Bunny-Hop-Script-Auto-Bhop-Movement-Tool-2026,https://github.com/redjellyfishrampart/Bunny-Hop-Script-Auto-Bhop-Movement-Tool-2026,-10.163253784179688,0
+q39,Python recommendation system,10,4,1439227108,niakw/ProsperoEden-Encore,https://github.com/niakw/ProsperoEden-Encore,-10.257965087890625,0
+q40,Python web scraping,1,2,1437350211,Muhammadatef/gunners-analysis,https://github.com/Muhammadatef/gunners-analysis,0.8034092783927917,4
+q40,Python web scraping,2,4,1434524893,Faixiang/Moodle-MCP,https://github.com/Faixiang/Moodle-MCP,-0.5199316740036011,2
+q40,Python web scraping,3,1,1434107862,SonPhatTranDeveloper/vietnam-it-job-trends,https://github.com/SonPhatTranDeveloper/vietnam-it-job-trends,-5.235306739807129,4
+q40,Python web scraping,4,5,1434968118,wj-sidiss/etsy-otomasyon-full-full-surum,https://github.com/wj-sidiss/etsy-otomasyon-full-full-surum,-6.965356826782227,1
+q40,Python web scraping,5,20,1433739829,pavja2/smbc-source-oct-2026,https://github.com/pavja2/smbc-source-oct-2026,-7.552354335784912,0
+q40,Python web scraping,6,15,1433990381,Adityaraj0421/dalal-street-skills,https://github.com/Adityaraj0421/dalal-street-skills,-8.171920776367188,2
+q40,Python web scraping,7,6,1437250300,gxcuit/DiviWish,https://github.com/gxcuit/DiviWish,-8.94753360748291,2
+q40,Python web scraping,8,8,1440816152,lza6/CF-Bypass-Research,https://github.com/lza6/CF-Bypass-Research,-9.137482643127441,3
+q40,Python web scraping,9,10,1441863489,justhalfbit/xiaozhi-thinksmart-client,https://github.com/justhalfbit/xiaozhi-thinksmart-client,-9.272493362426758,0
+q40,Python web scraping,10,17,1440209531,pwikiayus/JavascriptSubtitlesOctopus,https://github.com/pwikiayus/JavascriptSubtitlesOctopus,-9.345439910888672,0

@@ -1,8 +1,0 @@
-query_id,repo_id,relevance,reason,evidence
-q21,1442452141,4,直接使用 Python/PyTorch 实现脉冲神经网络并驱动机器人；query 未限定网络类型。,description 明确列出 138k-neuron LIF 与 PyTorch/CUDA；本地 README 描述 FlyWire connectome 神经计算层。
-q22,1437404645,1,量化研究智能体带 Next.js 界面和 Node 依赖；不是用于构建 Node.js 对话机器人的项目，仅弱相关。,description 为 Python + Next.js AI quant research；README 的 Node 20+ 用于 web app 安装，主产品为研究问题与实验工作流。
-q30,1437404645,1,可回答量化市场问题并使用本地数据存储，但未提供面向通用数据库问题的问答工具。,本地 README 的产品为量化研究平台；selenespace ask 示例是 BTC 波动率问题，数据库主要保存研究和市场数据。
-q35,1441998475,0,扫描 PDF OCR/格式转换的界面概念说明，未提供 LangChain 文档摘要功能。,README 明确属于 OCR utility category 概念和示例工作流，并非可验证的摘要工具。
-q36,1435123267,0,旅行行程优化工具，没有多智能体辩论或相互质询机制。,description 为 TSP itinerary optimizer；README 的核心为行程/票价/合规数学计算和 MCP 接口。
-q38,1440014949,1,支持 MCP 集成和数据库保存运行轨迹，但功能是 agent 调试，不是通用 MCP 数据库查询或管理。,本地 README：MCP 客户端 instrumentation 与 tracedown mcp 用于诊断运行失败；SQLite/Postgres 为其后端存储。
-q40,1438862813,0,荷兰及比利时 Android 应用补丁集合，不提供 Python 网页抓取功能。,description 为 Morphe patches；README 介绍移除 Android 应用广告/跟踪/提示及 Morphe Manager 安装。
