@@ -45,3 +45,11 @@ same relevance judgments for evaluation.
 - [qrels.csv](evaluation/qrels.csv) contains 2,402 unique judgments. AP and precision count grades of 3 or 4 as relevant. AP@10 uses all relevant items in the judged pool as its denominator.
 - [Ranked results](evaluation/retrieval_results_annotated.csv) contains 3,000 rows. For reranking, select only BM25 ranks 1–25 per query and evaluate against the full qrels.
 - Reranking writes a [summary](evaluation/rerank_summary.csv), [per-query metrics](evaluation/rerank_per_query.csv), and the [top 10 results per query](evaluation/reranked_top10.csv).
+
+## Search interface
+
+A local web page takes a free-text query, retrieves the BM25 top 25, reranks them with the cross-encoder and shows the top 10. Each result lists the repository name, its repository and README links, and the language, owner and topics.
+
+    python3 app.py
+
+Then open http://127.0.0.1:8000. The server uses only the standard library and listens on localhost. Set up the cross-encoder as described above first. If its packages or model files in `.models/` are missing, the page still works but shows the plain BM25 ranking and says so. Use `--port` and `--model-dir` to change the port or the model location.

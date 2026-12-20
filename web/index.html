@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Project Search</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --bg:#f6f8fa; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--fg); background:#fff; }
+  main { max-width:820px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  form { display:flex; gap:8px; }
+  input[type=search] { flex:1; padding:10px 12px; font:inherit; border:1px solid var(--line); border-radius:6px; }
+  input[type=search]:focus { outline:2px solid var(--accent); outline-offset:-1px; }
+  button { padding:10px 18px; font:inherit; color:#fff; background:var(--accent); border:0; border-radius:6px; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  .examples { margin:10px 0 0; font-size:14px; color:var(--muted); }
+  .examples a { color:var(--accent); cursor:pointer; margin-right:12px; }
+  #status { margin:24px 0 8px; color:var(--muted); font-size:14px; }
+  #status.warn { color:#9a6700; }
+  ol { list-style:none; padding:0; margin:0; }
+  li { border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin-bottom:12px; }
+  .head { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  .rank { color:var(--muted); font-variant-numeric:tabular-nums; min-width:1.6em; }
+  .name { font-weight:600; font-size:17px; color:var(--accent); text-decoration:none; }
+  .name:hover { text-decoration:underline; }
+  .readme { font-size:14px; color:var(--accent); }
+  .desc { margin:6px 0 8px 0; }
+  .meta { display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:13px; color:var(--muted); }
+  .tag { background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:0 8px; }
+  .score { margin-left:auto; font-variant-numeric:tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <h1>GitHub Project Search</h1>
+  <p class="sub">Describe the technology or task you need. Results are ranked by BM25, then reranked by a cross-encoder.</p>
+  <form id="form">
+    <input id="q" type="search" maxlength="200" placeholder="e.g. Python OCR projects for extracting text from images" autofocus required>
+    <button id="go" type="submit">Search</button>
+  </form>
+  <div class="examples">Try:
+    <a>convert text to speech</a><a>projects combining LangChain and FastAPI</a><a>PyTorch object detection in images</a>
+  </div>
+  <div id="status" role="status"></div>
+  <ol id="results"></ol>
+</main>
+<script>
+const form = document.getElementById("form"), box = document.getElementById("q"),
+      go = document.getElementById("go"), status = document.getElementById("status"),
+      list = document.getElementById("results");
+
+function el(tag, props = {}, ...kids) {
+  const node = Object.assign(document.createElement(tag), props);
+  for (const kid of kids) node.append(kid);
+  return node;
+}
+function safeUrl(url) { return /^https:\/\/github\.com\//.test(url || "") ? url : null; }
+
+function card(r) {
+  const head = el("div", {className: "head"}, el("span", {className: "rank", textContent: r.rank + "."}));
+  const href = safeUrl(r.repo_url);
+  head.append(href ? el("a", {className: "name", href, target: "_blank", rel: "noopener noreferrer", textContent: r.name})
+                   : el("span", {className: "name", textContent: r.name}));
+  const readme = safeUrl(r.readme_url);
+  if (readme) head.append(el("a", {className: "readme", href: readme, target: "_blank", rel: "noopener noreferrer", textContent: "README"}));
+  const meta = el("div", {className: "meta"});
+  if (r.language) meta.append(el("span", {className: "tag", textContent: r.language}));
+  if (r.owner) meta.append(el("span", {textContent: "by " + r.owner}));
+  for (const topic of r.topics.slice(0, 6)) meta.append(el("span", {className: "tag", textContent: topic}));
+  const score = r.ce_score === null ? "BM25 " + r.bm25_score : "CE " + r.ce_score + " · was BM25 #" + r.bm25_rank;
+  meta.append(el("span", {className: "score", textContent: score}));
+  return el("li", {}, head, el("p", {className: "desc", textContent: r.description || "No description."}), meta);
+}
+
+async function run(query) {
+  go.disabled = true; list.replaceChildren(); status.className = ""; status.textContent = "Searching…";
+  try {
+    const res = await fetch("/api/search?q=" + encodeURIComponent(query));
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Search failed");
+    if (!data.results.length) { status.textContent = "No projects matched. Try other keywords."; return; }
+    status.textContent = data.reranked ? "Top 10, reranked by the cross-encoder. CE = cross-encoder relevance score (higher is more relevant)."
+                                       : "Top 10 by BM25 only. " + data.note;
+    status.className = data.reranked ? "" : "warn";
+    list.append(...data.results.map(card));
+  } catch (error) {
+    status.className = "warn"; status.textContent = error.message;
+  } finally { go.disabled = false; }
+}
+
+form.addEventListener("submit", e => { e.preventDefault(); run(box.value.trim()); });
+document.querySelectorAll(".examples a").forEach(a =>
+  a.addEventListener("click", () => { box.value = a.textContent; run(a.textContent); }));
+</script>
+</body>
+</html>
