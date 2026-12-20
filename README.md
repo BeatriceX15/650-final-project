@@ -50,6 +50,6 @@ same relevance judgments for evaluation.
 
 A local web page takes a free-text query, retrieves the BM25 top 25, reranks them with the cross-encoder and shows the top 10. Each result lists the repository name, its repository and README links, and the language, owner and topics.
 
-    python3 app.py
+    .venv/bin/python app.py
 
-Then open http://127.0.0.1:8000. The server uses only the standard library and listens on localhost. Set up the cross-encoder as described above first. If its packages or model files in `.models/` are missing, the page still works but shows the plain BM25 ranking and says so. Use `--port` and `--model-dir` to change the port or the model location.
+Then open http://127.0.0.1:8000. The server listens on localhost. Run it with the `.venv` interpreter so the reranking packages are available; set up the cross-encoder as described above first. BM25 alone needs only the standard library, so plain `python3 app.py` also works but shows the BM25 ranking. If its packages or model files in `.models/` are missing, the page still works but shows the plain BM25 ranking and says so. Use `--port` and `--model-dir` to change the port or the model location.
